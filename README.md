@@ -7,7 +7,7 @@
 
 ---
 
-## 📌 Deskripsi Proyek
+## Deskripsi Proyek
 
 **Sistem Pakar Diagnosis Penyakit Gigi dan Mulut** adalah aplikasi berbasis kecerdasan buatan (*Expert System*) yang dirancang untuk membantu mengidentifikasi potensi penyakit gigi dan rongga mulut berdasarkan gejala-gejala yang dialami oleh pasien.
 
@@ -19,7 +19,7 @@ Aplikasi dikemas dalam bentuk **Jupyter Notebook interaktif** yang dilengkapi de
 
 ---
 
-## 🚀 Fitur Utama
+## Fitur Utama
 
 - **Basis Pengetahuan Komprehensif**:
   - Mencakup **21 Penyakit Gigi & Mulut** yang dikelompokkan ke dalam 4 kategori klinis.
@@ -43,7 +43,7 @@ Aplikasi dikemas dalam bentuk **Jupyter Notebook interaktif** yang dilengkapi de
 
 ---
 
-## 🩺 Daftar Penyakit & Kategori Klinis
+## Daftar Penyakit & Kategori Klinis
 
 Sistem mencakup 21 diagnosis penyakit yang terbagi dalam 4 kategori besar:
 
@@ -73,7 +73,7 @@ Sistem mencakup 21 diagnosis penyakit yang terbagi dalam 4 kategori besar:
 
 ---
 
-## 🧠 Alur & Metodologi Sistem
+## Alur & Metodologi Sistem
 
 ```mermaid
 flowchart TD
@@ -122,18 +122,18 @@ Skor kepastian diperoleh dari akumulasi bobot prioritas AHP dari seluruh gejala 
 
 ---
 
-## 📁 Struktur Berkas
+## Struktur Berkas
 
 ```text
 Sistem Pakar/
 │
-├── README.md                                                # Dokumentasi proyek
+├── README.md                                                 # Dokumentasi proyek
 └── sistem_pakar_gigi_menggunakan_backward_chaining_ahp.ipynb # Notebook utama sistem pakar
 ```
 
 ---
 
-## 🛠️ Prasyarat & Instalasi
+## Prasyarat & Instalasi
 
 ### 1. Kebutuhan Sistem
 - **Python 3.8** atau versi yang lebih baru
@@ -170,7 +170,7 @@ pip install jupyterlab
 
 ---
 
-## 💻 Panduan Penggunaan
+## Panduan Penggunaan
 
 1. **Jalankan Jupyter Notebook**:
    ```bash
@@ -193,13 +193,13 @@ pip install jupyterlab
 
 ---
 
-## ⚠️ Penafian Medis (*Medical Disclaimer*)
+## Penafian Medis (*Medical Disclaimer*)
 
 > **PENTING**:
 > Sistem pakar ini dibuat untuk keperluan **penelitian akademis, edukasi, dan penapisan awal (*preliminary screening*)**. Hasil yang diberikan oleh sistem ini merupakan analisis berbasis probabilitas dan aturan pakar, **bukan diagnosis medis definitif**. Untuk penegakan diagnosis yang akurat dan penanganan medis lebih lanjut, pasien disarankan untuk tetap berkonsultasi langsung dengan **dokter gigi profesional**.
 
 ---
 
-## 📄 Lisensi
+## Lisensi
 
 Proyek ini didistribusikan di bawah lisensi **MIT License**. Silakan gunakan, pelajari, dan kembangkan sesuai kebutuhan akademis dan penelitian Anda.
